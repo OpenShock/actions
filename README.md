@@ -18,3 +18,11 @@ Reusable composite GitHub Actions for OpenShock repos, one per subfolder.
 Reference these as `uses: OpenShock/actions/<name>@<ref>`, one step inside a job the caller owns (the caller still provides its own `runs-on`, `permissions`, and any `if:` guard).
 
 `OpenShock/release-tool` is intentionally not here. It's a separate Go program with its own build/release lifecycle, not a thin YAML wrapper, and it now handles its own release-mode git prep (rebase + tag fetch) internally.
+
+## Security
+
+Found a security vulnerability? **Please do not open a public issue.** Report it privately as described in the [OpenShock security policy](https://github.com/OpenShock/.github/blob/master/SECURITY.md).
+
+## Sponsor
+
+You can support the OpenShock dev team here: [Sponsor OpenShock](https://github.com/sponsors/OpenShock)
